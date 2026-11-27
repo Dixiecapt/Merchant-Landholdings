@@ -8,7 +8,7 @@
 
 **Buy land in Sailwind and work it.** Farms, fields, orchards, timber plots, garden boxes, houses and estates on many islands. Plant a crop, pay for the work, come back from sea and claim the harvest. Every place is built when the game runs; nothing in the game's files is changed.
 
-*Version 0.37.7 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
+*Version 0.37.8 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
 
 Merchant Landholdings was called **Sailwind Farming**. It is the same mod under a new name: its ID, its DLL (`SailwindFarming.dll`), its F1 settings and its save notes are unchanged, so your settings and saves carry on.
 
@@ -16,8 +16,8 @@ Two PDFs come with the download: **Merchant Landholdings - Land Planner Manual**
 
 ## Download
 - **Latest release:** https://github.com/Dixiecapt/Merchant-Landholdings/releases/latest
-- `MerchantLandholdings-0.37.7.zip` - for installing by hand: unzip into your Sailwind `BepInEx\plugins\` folder (it holds a `SailwindFarming` folder).
-- `MerchantLandholdings-0.37.7-thunderstore.zip` - for a mod manager (import it as a local mod).
+- `MerchantLandholdings-0.37.8.zip` - for installing by hand: unzip into your Sailwind `BepInEx\plugins\` folder (it holds a `SailwindFarming` folder).
+- `MerchantLandholdings-0.37.8-thunderstore.zip` - for a mod manager (import it as a local mod).
 - The two PDFs: the Land Planner Manual and the Real Estate Catalogue.
 
 ## What is in it
@@ -143,7 +143,7 @@ It only shows. Buying, planting and claiming are done in each farm's own book, a
 - **Climate** is optional. With it, crops have seasons (see the rules). Without it, there are no seasons.
 
 ## Compatibility
-- **Oasis Trading Company Estates** (the stand-alone Oasis house mod) is now inside this mod. **Remove the old `OasisHouseFix.dll`.** They share one ID, so BepInEx loads only one of them. The house, warehouse, roof and floors are the same as the stand-alone 1.4.8, so things you placed in the house stay where you put them. The house is the game's own price again, 280 gold.
+- **Oasis Trading Company Estates** (the stand-alone Oasis house mod) is now inside this mod. **Remove the old `OasisHouseFix.dll`.** If it is still installed, it runs the Oasis house and this mod's copy stays off (the log says so). The house, warehouse, roof and floors are the same as the stand-alone 1.4.8, so things you placed in the house stay where you put them. The house is the game's own price again, 280 gold.
 - **Save numbers moved (15 Nov 2026).** Our buildings now use save numbers 1221 to 1260, above every ship mod's numbers, and the game's table of saved things is stretched to hold them. An older save is renumbered when it loads, with everything kept in each building. A copy of the save from before is kept beside it (`slotN.save.before-save-numbers`). A save made after this cannot be read by Sailwind Farming older than 0.28.0.
 - If another mod uses one of our save numbers, that building is not made and the log says so. Each number can be changed in F1.
 - Played in our own test game beside Save Cleaner, Dinghies, ShipShape, Paraw, Better Ports, Simple Tides and Economy Overhaul; the save-number move was made to fit around them.
@@ -155,7 +155,7 @@ Make a copy of your saves first.
 - Seed crates are the game's candle crates and vegetable crates are plain crates; without the mod they stay as those.
 
 ## Settings (F1)
-The settings are under **Merchant Landholdings** (the Oasis house under **Sailwind Farming - Oasis Trading Company Estates**). A few to know:
+The settings are under **Merchant Landholdings** (the Oasis house's under the sections starting **Oasis house**; since 0.37.8 - your old Oasis settings are copied over once). A few to know:
 - **Trade:** field price, days to grow, crates a harvest, planting fee, fertilizer, days a harvest keeps, seed crate worth, season bonus and penalty.
 - **Each farm and house** has its own section (Saffron's under Estate, Grounds and Fittings; then Oasis farm, Fort garden, Mount Malefic farm, Fey Valley farm, Sage Hills farm, Kicia Bay farm, Fire Fish farm, Senna farm, Lions Fang estate, Chronos farm, Aestra Abbey, Old Ankh Town, Gold Rock City house, Tamarack farm): its price, its save number, and its parts.
 - **Kicia Bay farm:** the fee to tend a lumber plot (2000) and the days for a bundle of logs (90).
