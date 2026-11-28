@@ -8,7 +8,7 @@
 
 **Buy land in Sailwind and work it.** Farms, fields, orchards, timber plots, garden boxes, houses and estates on many islands. Plant a crop, pay for the work, come back from sea and claim the harvest. Every place is built when the game runs; nothing in the game's files is changed.
 
-*Version 0.37.9 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
+*Version 0.37.10 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
 
 Merchant Landholdings was called **Sailwind Farming**. It is the same mod under a new name: its ID, its DLL (`SailwindFarming.dll`), its F1 settings and its save notes are unchanged, so your settings and saves carry on.
 
@@ -16,8 +16,8 @@ Two PDFs come with the download: **Merchant Landholdings - Land Planner Manual**
 
 ## Download
 - **Latest release:** https://github.com/Dixiecapt/Merchant-Landholdings/releases/latest
-- `MerchantLandholdings-0.37.8.zip` - for installing by hand: unzip into your Sailwind `BepInEx\plugins\` folder (it holds a `SailwindFarming` folder).
-- `MerchantLandholdings-0.37.8-thunderstore.zip` - for a mod manager (import it as a local mod).
+- `MerchantLandholdings-0.37.10.zip` - for installing by hand: unzip into your Sailwind `BepInEx\plugins\` folder (it holds a `SailwindFarming` folder).
+- `MerchantLandholdings-0.37.10-thunderstore.zip` - for a mod manager (import it as a local mod).
 - The two PDFs: the Land Planner Manual and the Real Estate Catalogue.
 
 ## What is in it
