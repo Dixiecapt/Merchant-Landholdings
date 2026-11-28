@@ -8,7 +8,7 @@
 
 **Buy land in Sailwind and work it.** Farms, fields, orchards, timber plots, garden boxes, houses and estates on many islands. Plant a crop, pay for the work, come back from sea and claim the harvest. Every place is built when the game runs; nothing in the game's files is changed.
 
-*Version 0.37.8 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
+*Version 0.37.9 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
 
 Merchant Landholdings was called **Sailwind Farming**. It is the same mod under a new name: its ID, its DLL (`SailwindFarming.dll`), its F1 settings and its save notes are unchanged, so your settings and saves carry on.
 
